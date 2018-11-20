@@ -1,5 +1,5 @@
 ### Welcome to the ITShoe wiki!
 
-*Insert here project details!!!!*
+* project details!!!! MISSING*
 
 **Check the README file for more information.**
