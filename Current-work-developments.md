@@ -1,4 +1,4 @@
-1- ITshoe sensors readings (fixed); higher delay between readings without compromising the acquisition rate;
+1- ITshoe sensors readings (fixed); higher delay between readings without compromising the acquisition rate;\n
 2- Replacement of the right ITshoe power module;
 3- Small improvements in the installation of the sensors in the ITshoes;
 4- Mysql database: installation and creation of a database. Creation of a table to accept all the sensors readings, gait parameters, ITshoe IP/ID, date, and other useful information; Script to query information in&out on ROS;
