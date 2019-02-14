@@ -6,7 +6,7 @@ Mysql Database : (itshoedata) this database has 3 tables, 1 to store the sensors
 
 3- "moveto.py" communicate with the robot and request the joint data during a moveto action.
 
-table sctrutures:
+table structures:
 
 (itshoedata) : | IP | DATE | n reads | s1 to s8 | other (info about the experience) |
 
