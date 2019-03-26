@@ -25,5 +25,5 @@ The parameters of the gait that are user-settable are: Max step X; Max step Y; m
 
 **Cartesian Control:**
 
-**1- setPosition/positionInterpolations (Blocking-Call):** Allow to choose a frame (world, robot or torso frame) and move the effector/s of the robot in a cartesian space (x,y,z,wx,wy,wz). This function also requires the time that corresponds to each effector path.
+**1- setPosition/positionInterpolations (Blocking-Call):** Allow to choose a frame (world, robot or torso frame) and move the effector/s of the robot in a cartesian space (x,y,z,wx,wy,wz). This function also requires the time for each effector path.
 
