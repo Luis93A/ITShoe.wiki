@@ -2,7 +2,7 @@ NAOQI API allows an "user-friendly" way to "control" the robot NAO.
 
 **Joint control: **
 
-**1 - angleInterpolation/angleInterpolation with speed (Blocking Call): ** Interpolates one or multiple joints to a target angle or along timed trajectories. Inputs(4): Joint name/s, angleList/s, timeList/s, absolute or relative angles
+**1 - angleInterpolation/angleInterpolation with speed (Blocking Call):**  Interpolates one or multiple joints to a target angle or along timed trajectories. Inputs(4): Joint name/s, angleList/s, timeList/s, absolute or relative angles
 
 or
 
