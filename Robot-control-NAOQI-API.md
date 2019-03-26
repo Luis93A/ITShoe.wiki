@@ -19,7 +19,7 @@ and
 **1 - move/setWalkTargetVelocity  (Non-Blocking Call):** makes the robot move at the given velocity with a move configuration. Since this is a non-blocking call it is possible to "interrupt" and change one or both foot gait configuration. Additionally it is also possible to control the robot head and arms while moving.
 The parameters of the gait that are user-settable are: Max step X; Max step Y; max rotation around Z; Max step frequency (0-1 normalized; Step height; TorsoWx (torso rotation aroud X); TorsoWy. 
 
-**2- walkto (Blocking-Call): ** Same as previous but nothing can be done until the walk action is done, since this is a blocking call. 
+**2- walkto (Blocking-Call):** Same as previous but nothing can be done until the walk action is done, since this is a blocking call. 
 
 **3 - moveIsActive:** Allow the user to do "N" instructions while the robot is moving. 
 
