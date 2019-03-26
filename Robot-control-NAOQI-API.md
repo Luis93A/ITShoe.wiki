@@ -1,4 +1,4 @@
-Using the NAOQI API it is possible to make the robot walk while making some adjusts that can improve the robot gait performance on different floors 
+NAOQI API allows an "user-friendly" way to "control" the robot NAO. 
 
 **Joint control: **
 
