@@ -1,6 +1,6 @@
 **WW 2020**, 
 
-after learning how to use gitpod and explore some of the tools that were installed on it, I had no more news from them. Because of the covid situation it is in stand by.. Their last message via Slack was on 7th march .
+after learning how to use gitpod and explore some of the tools that were installed on it, I had no more news from them. Because of the covid situation it is in stand by.. Their last message via Slack was on 27th march .
 
 **Do a semester outside** 
 
