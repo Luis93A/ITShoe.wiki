@@ -3,9 +3,9 @@
 
 ## Codigo	Disciplina	
 
-**48035	DESENVOLVIMENTO DE FERRAMENTAS DE SIMULAÇÃO NUMÉRICA	**
+**48035	DESENVOLVIMENTO DE FERRAMENTAS DE SIMULAÇÃO NUMÉRICA**
 
-Studying and implementing Time series (e.g LSTM models..) using tensorflow and python language. 
+Studying and implementing Time series (LSTM models..) using tensorflow and python language. 
 
 work plan:
 1- Preprocessing Time Series data
@@ -15,17 +15,17 @@ work plan:
 Presentation (23 April)
 Final Presentation + report + online work script (end of May)
 
-**47421	EMPREENDEDORISMO	**
+**47421	EMPREENDEDORISMO**
 
 75% done.
 25% group project + presentation (21 May)
 
-**48031	INGLÊS	**
+**48031	INGLÊS**
 classes  + assignments (short
  review report + scientific paper + oral presentation) 
 (until the end of the semester)
 
-**48013	MÉTODOS COMPUTACIONAIS EM ENGENHARIA MECÂNICA	**
+**48013	MÉTODOS COMPUTACIONAIS EM ENGENHARIA MECÂNICA**
 
 1- Itshoe (2 parts) added and assembled using Abaqus software (done)
 2- properties, step, interaction, load , mesh (done)
@@ -41,7 +41,7 @@ classes  + assignments (short
 
 3- report (not yet done)
 	
-**49854	PROJECTO DE TESE II	**
+**49854	PROJECTO DE TESE II**
 
 1- Continuation of the PTI and future tasks plan (under development)
 
