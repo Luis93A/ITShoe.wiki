@@ -8,6 +8,7 @@
 Studying and implementing Time series (LSTM models..) using tensorflow and python language. 
 
 work plan:
+
 1- Preprocessing Time Series data
 2- training recurrent neural networks (LSTM model)
 3- classify floors
