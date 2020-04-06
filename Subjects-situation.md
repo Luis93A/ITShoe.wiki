@@ -57,7 +57,7 @@ classes + assignments (short review report + scientific paper + oral presentatio
 
 **40181	SISTEMAS AVANÇADOS DE AUTOMAÇÃO**
 
-1- App to connect with itshoes, robot nao and db (tkinker, python) (done)
+1- App to connect and/or control the robot nao, itshoes and db (tkinker, python) (done)
 
 2- link between ROS and tkinker app (done)
 
